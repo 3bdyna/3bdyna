@@ -1,6 +1,6 @@
 # 3bdyna
 
-I build Windows apps and web tools.
+idk what i be doing ngl
 
 🌐 [3bdyna.github.io](https://3bdyna.github.io)
 
