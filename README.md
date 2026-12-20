@@ -2,8 +2,6 @@
 
 idk what i be doing ngl
 
-🌐 [3bdyna.github.io](https://3bdyna.github.io)
-
 ### Projects
 - **[ClipMic](https://github.com/3bdyna/ClipMic)** — Windows soundboard, rolling audio clipper (WASAPI), and DirectMic injector.
 - **[Antigravity Control Center](https://github.com/3bdyna/Antigravity-Control-Center)** — Windows tray app for Google Antigravity IDE quota & token tracking.
